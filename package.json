@@ -1,6 +1,6 @@
 {
   "name": "jlpt-level-estimator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Adaptive JLPT kanji & vocabulary level estimator with typed input, user accounts, and progress analytics.",
   "scripts": {

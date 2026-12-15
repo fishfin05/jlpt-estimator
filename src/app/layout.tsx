@@ -3,6 +3,7 @@ import './globals.css'
 import { getUser } from '@/lib/auth-server'
 import { NavGuardProvider } from '@/components/NavGuardProvider'
 import TopNav from '@/components/TopNav'
+import { version } from '../../package.json'
 
 export const metadata: Metadata = {
   title: 'JLPT Level Estimator',
@@ -27,6 +28,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <NavGuardProvider>
           <TopNav email={user?.email} />
           {children}
+          <footer style={{ textAlign: 'center', padding: 12, fontSize: 12, opacity: 0.5 }}>v{version}</footer>
         </NavGuardProvider>
       </body>
     </html>
